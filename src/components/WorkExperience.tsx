@@ -12,20 +12,18 @@ const WorkExperience = () => {
 
       {workExperienceData.map((item) => (
         <div key={item.id} className="flex flex-col md:flex-row gap-4 mb-8">
-          <div className="hidden md:block min-w-52 md:mr-4">
+          <div className="hidden md:block min-w-50">
             <p className="text-[#a8adb2] text-sm xs:text-base">
               {item.start} - {item.end}
             </p>
           </div>
           <div className="flex flex-col">
-            <h3 className="text-white text-base font-semibold">
-              {item.position}
-            </h3>
-            <p className="text-[#a8adb2] text-sm xs:text-base ">
-              {item.company} • {item.workType}
-            </p>
-            <p className="md:hidden text-[#afb4b9] text-sm mt-1 mb-4">
+            <h3 className="text-white text-base font-bold">{item.position}</h3>
+            <p className="md:hidden text-[#a8adb2] text-sm xs:text-base mb-1">
               {item.start} - {item.end}
+            </p>
+            <p className="text-[#d4d4d4] font-semibold text-sm xs:text-base mb-1">
+              {item.company} • {item.workType}
             </p>
             <p className="text-[#a8adb2] text-sm xs:text-base">
               {item.description}
