@@ -36,7 +36,7 @@ const workExperienceData: WorkExperienceItem[] = [
     description:
       "Worked 8 months at an accounting company, maintaining and improving the client-facing application. Developed new features, fixed bugs, designed UI, and created APIs using HTML, CSS, Bootstrap, JavaScript, PHP (Laravel), and SQL, both independently and in a team.",
     start: "May 2025",
-    end: "Dec 2025",
+    end: "December 2025",
     workType: "Full-time",
   },
 ];

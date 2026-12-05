@@ -12,7 +12,7 @@ const WorkExperience = () => {
 
       {workExperienceData.map((item) => (
         <div key={item.id} className="flex flex-col md:flex-row gap-4 mb-8">
-          <div className="hidden md:block min-w-42 md:mr-4">
+          <div className="hidden md:block min-w-52 md:mr-4">
             <p className="text-[#a8adb2] text-sm xs:text-base">
               {item.start} - {item.end}
             </p>
